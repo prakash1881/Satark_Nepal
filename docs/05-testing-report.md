@@ -25,13 +25,13 @@ Complete the actual results after testing each feature.
 
 | Test Case | Expected Result | Actual Result | Status |
 |---|---|---|---|
-| Homepage | Homepage loads correctly | [Fill in] | [Pending] |
-| Navigation | Sections open correctly | [Fill in] | [Pending] |
-| Back navigation | Returns to previous section | [Fill in] | [Pending] |
-| Gemini integration | Generates an analysis | [Fill in] | [Pending] |
-| Suspicious message | Shows possible warning signs | [Fill in] | [Pending] |
-| Get Help | Displays response guidance | [Fill in] | [Pending] |
-| Community Talk | Behaves as described | [Fill in] | [Pending] |
+| Homepage | Homepage loads correctly | The published SATARK Nepal application opened successfully through its public URl and worked normally during the initial check.[pass]
+| Navigation | Sections open correctly | [Main navigation options opened their respective sections sucessfully] | [pass] |
+| Back navigation | Return to previous view | [The in app Back button and browser Back button returned to previous view] | [Pass] |
+| Gemini integration | Generates an analysis | [Gemini successfully analysed the fictional job-offer message and identified the advance-payment request as a potential warning sign] | [Pass] |
+| Suspicious message | Shows possible warning signs | [You have won NPR 50,000 in our lucky draw. Pay NPR 1,000 as a processing fee to claim your prize immediately.] | [Pass] |
+| Get Help | Displays response guidance | [The Get Help section displayed victim-response guidance and the available official support links opened successfully.] | [Pass] |
+| Community Talk | Behaves as described | [] | [Pending] |
 | Mobile responsiveness | Interface adapts to mobile | [Fill in] | [Pending] |
 | External links | Open intended resources | [Fill in] | [Pending] |
 
