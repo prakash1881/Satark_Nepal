@@ -31,9 +31,9 @@ Complete the actual results after testing each feature.
 | Gemini integration | Generates an analysis | [Gemini successfully analysed the fictional job-offer message and identified the advance-payment request as a potential warning sign] | [Pass] |
 | Suspicious message | Shows possible warning signs | [You have won NPR 50,000 in our lucky draw. Pay NPR 1,000 as a processing fee to claim your prize immediately.] | [Pass] |
 | Get Help | Displays response guidance | [The Get Help section displayed victim-response guidance and the available official support links opened successfully.] | [Pass] |
-| Community Talk | Behaves as described | [] | [Pending] |
-| Mobile responsiveness | Interface adapts to mobile | [Fill in] | [Pending] |
-| External links | Open intended resources | [Fill in] | [Pending] |
+| Community Talk | Behaves as described | [Further testing of post creation, comments, replies were tested and worked as expected] | [Pass] |
+| Mobile responsiveness | Interface adapts to mobile | [The application was tested using chrome dev tools in mobile device mode. Text, navigation, buttons, and a page was displayed correctly at a mobile viewpoint width of approxiamately 375 px.] | [Pass] |
+| External links | Open intended resources | [Nepal Cyber Crime and contact us links were tested  and successfully opened their respective offical websites.] | [Pass] |
 
 ## 4. AI Testing
 
