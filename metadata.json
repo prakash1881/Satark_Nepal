@@ -1,0 +1,6 @@
+{
+  "name": "SATARK Nepal",
+  "description": "SATARK Nepal helps people in Nepal verify suspicious online messages, learn about local scam tactics, and find trusted digital safety resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
